@@ -6,8 +6,9 @@ const Navbar = () => {
    <>
     
    <section className="border-2 flex justify-end space-x-4 h-[50px] text-[24px]">
-     <Link to={"/"}>SignUp</Link>
+     <Link to={"/"}>Logout</Link>
     <Link to={"Signin"}>SignIn</Link>
+    
    </section>
    </>
   )
